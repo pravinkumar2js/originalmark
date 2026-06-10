@@ -7,7 +7,7 @@ import QRCode from "qrcode";
  */
 export async function generateQrCode(
   certificateId: string,
-  baseUrl = "https://originalmark.io"
+  baseUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"
 ): Promise<string> {
   const content = `${baseUrl}/verify?cert=${certificateId}`;
   return QRCode.toDataURL(content, {
