@@ -1,0 +1,54 @@
+/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-mono: "JetBrains Mono", "Fira Code", "Consolas", monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background: #00d68f30;
+    color: #00ffb0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0c0f18;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e2535;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #28304a;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .text-seal-glow {
+    text-shadow: 0 0 20px #00d68f60;
+  }
+
+  .border-seal-glow {
+    box-shadow: 0 0 0 1px #00d68f40, 0 0 16px #00d68f20;
+  }
+}
